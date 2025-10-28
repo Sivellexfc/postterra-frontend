@@ -1,0 +1,101 @@
+<div class="canvas-container">
+  <canvas #canvas></canvas>
+</div>
+
+<div class="hidden fixed flex flex-col right-5 top-1/2 -translate-y-1/2 bg-white border border-gray-200 shadow-md text-md rounded-md z-[1000] select-none transition">
+  <button
+    (click)="addNewText()"
+    class="cursor-pointer px-3 py-3 hover:bg-gray-50"
+  >
+    <lucide-icon name="plus" size="20" class="text-gray-700"></lucide-icon>
+  </button>
+  <hr>
+  <button
+    (click)="deleteSelected()"
+    class="cursor-pointer px-3 py-3 hover:bg-gray-50"
+  >
+    <lucide-icon name="trash2" size="20" class="text-gray-700"></lucide-icon>
+  </button>
+  <hr>
+  <button
+    (click)="addNewText()"
+    class="cursor-pointer px-3 py-3 hover:bg-gray-50"
+  >
+    <lucide-icon name="image" size="20" class="text-gray-700"></lucide-icon>
+  </button>
+  <hr>
+  <button
+    (click)="toggleDrawingMode()"
+    class="cursor-pointer px-3 py-3 hover:bg-gray-50">
+    <lucide-icon name="pencil-line" size="20" class="text-gray-700"></lucide-icon>
+  </button>
+  <hr>
+  <button
+    (click)="addRectangle()"
+    class="cursor-pointer px-3 py-3 hover:bg-gray-50">
+    <lucide-icon name="pencil-line" size="20" class="text-gray-700"></lucide-icon>
+  </button>
+</div>
+
+
+
+<div class="hidden fixed flex items-center flex-row bottom-10 left-1/2 -translate-x-1/2 bg-white border border-gray-200 shadow-md text-md rounded-md z-[1000] select-none transition">
+  <button
+    (click)="toggleBold()"
+    class="cursor-pointer px-3 py-3 hover:bg-gray-50"
+  >
+    <lucide-icon name="bold" size="20" class="text-gray-700"></lucide-icon>
+  </button>
+  <div class="w-px h-6 bg-gray-300"></div>
+  <button
+    (click)="toggleItalic()"
+    class="cursor-pointer px-3 py-3 hover:bg-gray-50"
+  >
+    <lucide-icon name="italic" size="20" class="text-gray-700"></lucide-icon>
+  </button>
+  <div class="w-px h-6 bg-gray-300"></div>
+  <button
+    (click)="changeFontSize(30)"
+    class="cursor-pointer px-3 py-3 hover:bg-gray-50"
+  >
+    <lucide-icon name="a-large-small" size="20" class="text-gray-700"></lucide-icon>
+  </button>
+  <div class="w-px h-6 bg-gray-300"></div>
+  <button
+    (click)="changeTextColor('asdasda')"
+    class="cursor-pointer px-3 py-3 hover:bg-gray-50">
+    <div class="w-5 h-5 bg-red-500 rounded-md"></div>
+  </button>
+  <div class="w-px h-6 bg-gray-300"></div>
+  <button
+    (click)="changeBackgroundColor('#90ee90')"
+    class="cursor-pointer px-3 py-3 hover:bg-gray-50">
+    <lucide-icon name="highlighter" size="20" class="text-gray-700"></lucide-icon>
+  </button>
+  <div class="w-px h-6 bg-gray-300"></div>
+  <button
+    (click)="saveCanvasState()"
+    class="cursor-pointer px-3 py-3 hover:bg-gray-50">
+    save
+  </button>
+</div>
+
+
+<div class="fixed flex items-center bg-gray-100 flex-row bottom-10 left-1/2 -translate-x-1/2 bg-white border border-gray-200 shadow-md text-md rounded-md z-[1000] select-none transition">
+  <button
+    disabled
+    (click)="toggleBold()"
+    class="cursor-not-allowed px-3 py-3 bg-gray-100 text-gray-500"
+  >
+    Düzenle
+  </button>
+  <div class="w-px h-6 bg-gray-300"></div>
+  <button
+    disabled
+    (click)="toggleBold()"
+    class="cursor-not-allowed px-3 py-3 bg-gray-100 text-gray-500"
+  >
+    Yazdır
+  </button>
+</div>
+

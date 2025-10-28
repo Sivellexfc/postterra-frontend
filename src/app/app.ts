@@ -1,9 +1,12 @@
 import { Component, signal } from '@angular/core';
 import {Router, RouterOutlet} from '@angular/router';
+import {NgIf} from '@angular/common';
+import {Header} from './components/header/header';
+import {MatIconModule} from '@angular/material/icon';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [RouterOutlet,NgIf,Header,MatIconModule],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })

@@ -1,0 +1,130 @@
+<div
+  class="fixed flex items-center bottom-10 left-1/2 -translate-x-1/2 border border-gray-200 text-gray-700 rounded-md shadow-md select-none space-x-2 px-2 py-1 z-[1000] font-sans bg-white"
+>
+  <button
+    (click)="toggleBoldSelection()"
+    class="flex items-center justify-center w-10 h-10 rounded-md hover:bg-gray-100 transition"
+    aria-label="Toggle Bold"
+  >
+    <mat-icon>format_bold</mat-icon>
+  </button>
+
+  <button
+    (click)="toggleItalic()"
+    class="flex items-center justify-center w-10 h-10 rounded-md hover:bg-gray-100 transition"
+    aria-label="Toggle Italic"
+  >
+    <mat-icon>format_italic</mat-icon>
+  </button>
+
+  <button
+    (click)="toggleUnderline()"
+    class="flex items-center justify-center w-10 h-10 rounded-md hover:bg-gray-100 transition"
+    aria-label="Toggle Underline"
+  >
+    <lucide-icon name="underline" size="20"></lucide-icon>
+  </button>
+
+  <div class="w-px h-6 bg-gray-300"></div>
+
+  <div class="flex items-center space-x-2">
+    <button
+      (click)="toggleFontSizeSelection(fontSize)"
+      class="cursor-pointer px-3 hover:bg-gray-50"
+    >
+      <lucide-icon name="a-large-small" size="20" class="text-gray-700"></lucide-icon>
+    </button>
+    <input
+      type="number"
+      [(ngModel)]="fontSize"
+      class="flex-1 border text-center text-gray-700 placeholder-gray-400 no-spin h-8 rounded-md"
+      placeholder="16"
+      min="1"
+      max="100"
+    />
+  </div>
+
+  <div class="w-px h-6 bg-gray-300"></div>
+
+  <button
+    (click)="toggleTextColorSelection('#c60d0d')"
+    class="w-6 h-6 rounded-md hover:ring-2 hover:ring-red-600 transition"
+    aria-label="Text Color Red"
+    style="background-color: #c60d0d"
+  ></button>
+
+  <button
+    (click)="toggleHighlightSelection()"
+    class="flex items-center justify-center w-10 h-10 rounded-md hover:bg-gray-100 transition"
+    aria-label="Toggle Highlight"
+  >
+    <lucide-icon name="highlighter" size="20"></lucide-icon>
+  </button>
+
+  <div class="w-px h-6 bg-gray-300"></div>
+
+  <button
+    class="flex items-center justify-center w-10 h-10 rounded-md hover:bg-gray-100 transition"
+    aria-label="Toggle Superscript"
+  >
+    <lucide-icon name="arrow-up" size="20"></lucide-icon>
+  </button>
+
+  <button
+    class="flex items-center justify-center w-10 h-10 rounded-md hover:bg-gray-100 transition"
+    aria-label="Toggle Subscript"
+  >
+    <lucide-icon name="arrow-down" size="20"></lucide-icon>
+  </button>
+
+  <div class="w-px h-6 bg-gray-300"></div>
+
+  <button
+    class="flex items-center justify-center w-10 h-10 rounded-md hover:bg-gray-100 transition"
+    (click)="alignTextLeft()"
+    aria-label="Align Left"
+  >
+    <mat-icon>format_align_left</mat-icon>
+  </button>
+
+  <button
+    (click)="alignTextCenter()"
+    class="flex items-center justify-center w-10 h-10 rounded-md hover:bg-gray-100 transition"
+    aria-label="Align Center"
+  >
+    <mat-icon>format_align_center</mat-icon>
+  </button>
+
+  <button
+    (click)="alignTextRight()"
+    class="flex items-center justify-center w-10 h-10 rounded-md hover:bg-gray-100 transition"
+    aria-label="Align Right"
+  >
+    <mat-icon>format_align_right</mat-icon>
+  </button>
+
+  <button
+    (click)="alignTextJustify()"
+    class="flex items-center justify-center w-10 h-10 rounded-md hover:bg-gray-100 transition"
+    aria-label="Align Justify"
+  >
+    <mat-icon>format_align_justify</mat-icon>
+  </button>
+
+  <div class="w-px h-6 bg-gray-300"></div>
+
+  <button
+    class="flex items-center justify-center w-10 h-10 rounded-md hover:bg-gray-100 transition"
+    aria-label="Clear Formatting"
+  >
+    <mat-icon>ink_eraser_off</mat-icon>
+  </button>
+
+  <button
+    (click)="saveCanvasState()"
+    class="flex items-center justify-center w-10 h-10 rounded-md hover:bg-gray-100 transition"
+    aria-label="Save"
+  >
+    <mat-icon>save</mat-icon>
+  </button>
+</div>

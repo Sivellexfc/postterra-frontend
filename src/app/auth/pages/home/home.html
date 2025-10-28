@@ -1,0 +1,14 @@
+<div class="max-w-screen-xl mx-auto my-24 px-4">
+  <h1 class="text-4xl font-bold">Blogs</h1>
+
+  <div *ngIf="blogs.length === 0">
+    <p>Henüz blog yok.</p>
+  </div>
+
+  <div *ngFor="let blog of blogs" (click)="goToBlog(blog._id)" class="blog-item py-6 px-10 hover:bg-gray-50 cursor-pointer transition">
+    <h2 class="text-2xl">{{ blog.title }}</h2>
+    <p>Content burada gözükecek</p>
+    <small>Author: {{ blog._id }}</small>
+    <hr class="mt-6">
+  </div>
+</div>
